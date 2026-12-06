@@ -3,24 +3,24 @@
   "region": "경기 양평군",
   "sido": "경기",
   "group": "gyeonggi-si",
-  "updatedAt": "2026-11-24T16:20:24+09:00",
+  "updatedAt": "2026-12-06T21:35:30+09:00",
   "sparse": false,
-  "trades3m": 109,
+  "trades3m": 104,
   "trade": {
-    "week": "2026-11-3",
+    "week": "2026-11-5",
     "weeks": 4,
     "statsDays": 92,
-    "pyeongPrice": 1633,
+    "pyeongPrice": 1561,
     "m84": 46000,
-    "m59": 32750,
-    "count": 109,
+    "m59": 33500,
+    "count": 104,
     "highs": [
       {
-        "apt": "양평역한라비발디",
-        "area": 98.7,
-        "date": "2026-08-28",
-        "amount": 58000,
-        "prevHigh": 47500
+        "apt": "센트럴파크써밋",
+        "area": 80.4,
+        "date": "2026-11-07",
+        "amount": 61700,
+        "prevHigh": 61500
       },
       {
         "apt": "양수역이지움리버뷰",
@@ -34,14 +34,7 @@
         "area": 84.7,
         "date": "2026-09-30",
         "amount": 50000,
-        "prevHigh": 45000
-      },
-      {
-        "apt": "한화포레나양평",
-        "area": 75.0,
-        "date": "2026-10-14",
-        "amount": 42700,
-        "prevHigh": 40200
+        "prevHigh": 44841
       },
       {
         "apt": "양평휴먼빌리버파크어반",
@@ -49,18 +42,20 @@
         "date": "2026-09-09",
         "amount": 41000,
         "prevHigh": 40500
+      },
+      {
+        "apt": "블루밍1단지",
+        "area": 134.9,
+        "date": "2026-11-27",
+        "amount": 39500,
+        "prevHigh": 31500
       }
     ],
     "actives": [
       {
         "apt": "양평역한라비발디",
         "count": 25,
-        "median": 47000
-      },
-      {
-        "apt": "용문역반도유보라아이비파크",
-        "count": 8,
-        "median": 32750
+        "median": 46500
       },
       {
         "apt": "양평공흥3휴먼빌아틀리에",
@@ -68,90 +63,74 @@
         "median": 46714
       },
       {
+        "apt": "용문역반도유보라아이비파크",
+        "count": 6,
+        "median": 35500
+      },
+      {
         "apt": "행복마을(공흥주공)",
         "count": 6,
         "median": 17100
       },
       {
-        "apt": "블루밍2단지",
+        "apt": "한화포레나양평",
         "count": 5,
-        "median": 30000
+        "median": 35500
       }
     ]
   },
   "rent": {
-    "week": "2026-11-3",
+    "week": "2026-12-1",
     "weeks": 4,
-    "jeonseM84": 28500,
-    "jeonseM59": 13900,
+    "jeonseM84": 37500,
+    "jeonseM59": 26000,
     "monthlyDeposit": 3000,
-    "monthlyRent": 100,
-    "jeonseRatio": 80,
+    "monthlyRent": 70,
+    "jeonseRatio": 77,
     "ratioDays": 92,
-    "count": 27
+    "count": 30
   },
   "window": 4,
   "weeks": [
     {
-      "week": "2026-06-3",
-      "pyeongPrice": 1541,
-      "jeonseRatio": 66,
-      "tradeCount": 8,
-      "rentCount": 12
-    },
-    {
-      "week": "2026-06-4",
-      "pyeongPrice": 1516,
-      "jeonseRatio": 70,
-      "tradeCount": 9,
-      "rentCount": 18
-    },
-    {
-      "week": "2026-06-5",
-      "pyeongPrice": 1599,
-      "jeonseRatio": 72,
-      "tradeCount": 6,
-      "rentCount": 10
-    },
-    {
       "week": "2026-07-1",
       "pyeongPrice": 1673,
-      "jeonseRatio": 72,
+      "jeonseRatio": null,
       "tradeCount": 14,
       "rentCount": 10
     },
     {
       "week": "2026-07-2",
-      "pyeongPrice": 1637,
-      "jeonseRatio": 73,
+      "pyeongPrice": 1673,
+      "jeonseRatio": 74,
       "tradeCount": 11,
       "rentCount": 19
     },
     {
       "week": "2026-07-3",
-      "pyeongPrice": 1710,
-      "jeonseRatio": 74,
+      "pyeongPrice": 1673,
+      "jeonseRatio": 72,
       "tradeCount": 14,
       "rentCount": 18
     },
     {
       "week": "2026-07-4",
       "pyeongPrice": 1741,
-      "jeonseRatio": 70,
+      "jeonseRatio": 67,
       "tradeCount": 8,
       "rentCount": 15
     },
     {
       "week": "2026-07-5",
       "pyeongPrice": 1695,
-      "jeonseRatio": 73,
+      "jeonseRatio": 69,
       "tradeCount": 5,
       "rentCount": 4
     },
     {
       "week": "2026-08-1",
       "pyeongPrice": 1695,
-      "jeonseRatio": 75,
+      "jeonseRatio": 76,
       "tradeCount": 15,
       "rentCount": 28
     },
@@ -165,56 +144,56 @@
     {
       "week": "2026-08-3",
       "pyeongPrice": 1406,
-      "jeonseRatio": 77,
+      "jeonseRatio": 79,
       "tradeCount": 7,
       "rentCount": 16
     },
     {
       "week": "2026-08-4",
       "pyeongPrice": 1451,
-      "jeonseRatio": 77,
+      "jeonseRatio": 79,
       "tradeCount": 10,
       "rentCount": 11
     },
     {
       "week": "2026-08-5",
       "pyeongPrice": 1485,
-      "jeonseRatio": 77,
+      "jeonseRatio": 79,
       "tradeCount": 2,
       "rentCount": 2
     },
     {
       "week": "2026-09-1",
       "pyeongPrice": 1565,
-      "jeonseRatio": 76,
+      "jeonseRatio": 78,
       "tradeCount": 9,
       "rentCount": 12
     },
     {
       "week": "2026-09-2",
-      "pyeongPrice": 1576,
-      "jeonseRatio": 78,
-      "tradeCount": 12,
+      "pyeongPrice": 1565,
+      "jeonseRatio": 77,
+      "tradeCount": 11,
       "rentCount": 15
     },
     {
       "week": "2026-09-3",
-      "pyeongPrice": 1478,
+      "pyeongPrice": 1457,
       "jeonseRatio": 77,
       "tradeCount": 8,
       "rentCount": 16
     },
     {
       "week": "2026-09-4",
-      "pyeongPrice": 1485,
-      "jeonseRatio": 77,
+      "pyeongPrice": 1478,
+      "jeonseRatio": 78,
       "tradeCount": 7,
       "rentCount": 7
     },
     {
       "week": "2026-09-5",
-      "pyeongPrice": 1457,
-      "jeonseRatio": 77,
+      "pyeongPrice": 1435,
+      "jeonseRatio": 78,
       "tradeCount": 5,
       "rentCount": 2
     },
@@ -248,31 +227,52 @@
     },
     {
       "week": "2026-10-5",
-      "pyeongPrice": 1814,
+      "pyeongPrice": 1810,
       "jeonseRatio": 79,
-      "tradeCount": 2,
-      "rentCount": 4
+      "tradeCount": 3,
+      "rentCount": 5
     },
     {
       "week": "2026-11-1",
       "pyeongPrice": 1800,
       "jeonseRatio": 81,
-      "tradeCount": 6,
-      "rentCount": 3
+      "tradeCount": 9,
+      "rentCount": 5
     },
     {
       "week": "2026-11-2",
-      "pyeongPrice": 1795,
-      "jeonseRatio": 79,
-      "tradeCount": 5,
-      "rentCount": 11
+      "pyeongPrice": 1791,
+      "jeonseRatio": 77,
+      "tradeCount": 6,
+      "rentCount": 13
     },
     {
       "week": "2026-11-3",
+      "pyeongPrice": 1791,
+      "jeonseRatio": 79,
+      "tradeCount": 5,
+      "rentCount": 14
+    },
+    {
+      "week": "2026-11-4",
       "pyeongPrice": 1859,
-      "jeonseRatio": 80,
-      "tradeCount": 4,
-      "rentCount": 9
+      "jeonseRatio": 77,
+      "tradeCount": 5,
+      "rentCount": 10
+    },
+    {
+      "week": "2026-11-5",
+      "pyeongPrice": 1866,
+      "jeonseRatio": 77,
+      "tradeCount": 1,
+      "rentCount": 2
+    },
+    {
+      "week": "2026-12-1",
+      "pyeongPrice": 1866,
+      "jeonseRatio": 77,
+      "tradeCount": 0,
+      "rentCount": 4
     }
   ]
 }
